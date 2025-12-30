@@ -1,0 +1,4 @@
+Alice: We need to finalize the homepage redesign by Friday.
+Bob: I can handle the UI changes.
+Sarah: Marketing needs the final version by next Monday.
+Alice: Bob, please share updates by Thursday evening.
